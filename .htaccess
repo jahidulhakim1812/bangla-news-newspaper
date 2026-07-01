@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirect www to non-www (optional)
+# RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+# RewriteRule ^ http://%1%{REQUEST_URI} [R=301,L]
+
+# Block direct PHP access to includes folder
+RewriteRule ^includes/ - [F,L]
+
+# Pretty URLs (optional - not required since pages use direct .php)
